@@ -8,8 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-// One customer order. It can hold several hoodies.
-// It extends Subject, so every change is sent to the observers as a notification.
+
 public class Order extends Subject {
 
     private final int orderNumber;
@@ -44,7 +43,7 @@ public class Order extends Subject {
         return true;
     }
 
-    // number starts from 1, the same as in the order summary
+
     public boolean removeItem(int number) {
         if (status != OrderStatus.NEW) {
             notifyObservers("Sorry, this order is already " + status.name().toLowerCase()
