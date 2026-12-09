@@ -1,6 +1,6 @@
 # Hoodie Shop
 
-coursework for Object Oriented Programming (5COSC018C).
+Coursework for Object Oriented Programming (5COSC018C).
 
 ## Product
 
@@ -45,7 +45,7 @@ The program has to tell the customer when a customisation is added and when the 
 | Git username | Student ID |
 |---|---|
 | shokhjakhon-dev | 00019963 |
-| PARTNER_USERNAME | 00020184 |
+| Imronbekdev | 00020184 |
 
 ## Notes for the user
 
